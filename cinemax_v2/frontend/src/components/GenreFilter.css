@@ -1,0 +1,37 @@
+.genre-filter {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 32px;
+  padding: 20px 0;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+.genre-filter__btn {
+  padding: 8px 18px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.08);
+  transition: var(--transition);
+  white-space: nowrap;
+}
+
+.genre-filter__btn:hover {
+  color: white;
+  background: rgba(255,255,255,0.12);
+  border-color: rgba(255,255,255,0.2);
+}
+
+.genre-filter__btn--active {
+  color: white;
+  background: var(--accent);
+  border-color: var(--accent);
+}
+
+.genre-filter__btn--active:hover {
+  background: var(--accent-hover);
+}
